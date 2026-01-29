@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Web Layout</title>
+    <style>
+        /* Reset box-sizing for all elements */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0; /* Reset default body margins */
+        }
+
+        header {
+            background-color: powderblue;
+            padding: 5px;
+            text-align: center;
+            font-size: 35px;
+            color: white;
+        }
+
+        footer {
+            background-color: yellow;
+            padding: 5px;
+            text-align: center;
+            color: white;
+        }
+
+        ul.nav {
+            display: flex;
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            background-color: purple;
+        }
+
+        ul.nav li a {
+            display: block;
+            color: #f1f1f1;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        ul.nav li a:hover {
+            background-color: #dddddd;
+            color: black;
+        }
+
+        section {
+            display: flex; /* Use flexbox to align navside and article */
+        }
+
+        navside {
+            width: 30%;
+            background: #ccc;
+            padding: 20px;
+        }
+
+        navside ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        article {
+            width: 70%;
+            background-color: pink;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>SDIHS</h2>
+    <h3 style="font-size:18px;">Santo Domingo Integrated High School</h3>
+</header>
+
+<ul class="nav">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Doc1</a></li>
+    <li><a href="Duc2.html">Doc2</a></li>
+    <li><a href="Duc3.html">Doc3</a></li>
+</ul>
+
+<section>
+    <navside>
+        <ul>
+           
+            <li><a href="Zion Warwick A. Nino ACTIVITY 5.html">School Profile</a></li>
+            <li><a href="earth.html">Earthquake</a></li>
+            <li><a href="tables.html">Table</a></li>
+        </ul>
+    </navside>
+
+    <article>
+        <h1>School Profile</h1>
+        <p>Santo Domingo Integrated High School founded in 1971. <br>It is located at Barangay Santo Domingo, City of Santa Rosa, Laguna.</p>
+    </article>
+</section>
+
+<footer>
+    <p>zaiarmamenter@gmail.com | 09552651725</p>
+</footer>
+
+</body>
+</html>
